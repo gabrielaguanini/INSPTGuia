@@ -1,0 +1,349 @@
+/* ============================================
+   ESTILOS DEL RECURSO DIDÁCTICO - INSPT UTN
+   Paleta institucional: títulos #0C2454
+   ============================================ */
+
+/* Variables de color UTN */
+:root {
+  --utn-azul: #0C2454;
+  --utn-azul-hover: #061837;
+  --utn-gris-fondo: #f8f9fa;
+  --utn-gris-borde: #dee2e6;
+  --utn-blanco: #ffffff;
+  --utn-texto: #212529;
+}
+
+.recurso-didactico {
+  font-family: 'Merriweather', 'Georgia', serif;
+  background-color: var(--utn-blanco);
+  color: var(--utn-texto);
+}
+
+/* Títulos con color #0C2454 */
+.titulo-principal,
+.titulo-seccion,
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', 'Segoe UI', sans-serif;
+  letter-spacing: -0.01em;
+  color: #0C2454 !important;
+}
+
+.subtitulo-principal {
+  color: #6c757d !important;
+}
+
+/* Encabezado */
+.header-escudo-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .header-escudo-container {
+    flex-direction: row;
+  }
+}
+
+.escudo-utn {
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Separadores */
+.separador-grande {
+  letter-spacing: 6px;
+  color: #6c757d;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.separador-fino {
+  letter-spacing: 3px;
+  color: #adb5bd;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+/* Sección multimedia (video + QR) */
+.seccion-multimedia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: var(--utn-gris-fondo);
+  border: 1px solid var(--utn-gris-borde);
+  border-radius: 0.375rem;
+  align-items: center;
+}
+
+.video-wrapper {
+  flex: 2 1 300px;
+}
+
+.qr-wrapper {
+  flex: 0 0 auto;
+  text-align: center;
+}
+
+/* Placeholder de imágenes */
+.imagen-placeholder {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--utn-gris-fondo);
+  border: 1px dashed var(--utn-gris-borde);
+  border-radius: 0.375rem;
+  padding: 1.5rem;
+  color: #495057;
+  transition: all 0.2s ease;
+}
+
+.imagen-placeholder:hover {
+  background-color: #e9ecef;
+  border-color: #0C2454;
+}
+
+.imagen-placeholder i {
+  color: #6c757d;
+}
+
+/* Placeholder de QR */
+.qr-placeholder {
+  min-width: 130px;
+  font-family: 'Courier New', monospace;
+  background-color: var(--utn-blanco);
+  border: 1px solid var(--utn-gris-borde);
+  border-radius: 0.375rem;
+  padding: 1rem;
+  transition: all 0.2s ease;
+}
+
+.qr-placeholder:hover {
+  background-color: var(--utn-gris-fondo);
+  border-color: #0C2454;
+}
+
+/* Código inline */
+code {
+  background-color: #e9ecef;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  color: #0C2454;
+  font-size: 0.95em;
+  font-family: 'Courier New', monospace;
+}
+
+/* Botones de acción */
+.botones-accion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Botones UTN */
+.btn-utn {
+  background-color: #327bf9; 
+  color: #ffffff !important;
+  color: var(--utn-blanco);
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 500;
+  border: none;
+}
+
+.btn-utn:hover {
+  background-color: #15387e !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+.btn-outline-utn {
+  background-color: transparent;
+  color: #0C2454;
+  border: 1px solid #0C2454;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 500;
+}
+
+.btn-outline-utn:hover {
+  background-color: #0C2454;
+  color: var(--utn-blanco);
+}
+
+/* Tabla */
+.tabla-resumen {
+  font-size: 0.95rem;
+  border-color: var(--utn-gris-borde);
+}
+
+.tabla-header {
+  background-color: #0C2454 !important;
+  color: var(--utn-blanco) !important;
+}
+
+/* Nota del docente */
+.nota-docente {
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: var(--utn-gris-fondo);
+  border-left: 4px solid #0C2454;
+  border-radius: 0.375rem;
+}
+
+.comilla-izquierda,
+.comilla-derecha {
+  color: #0C2454;
+  opacity: 0.5;
+}
+
+/* ============================================
+   RESPONSIVE - Ajustes para móviles
+   ============================================ */
+
+@media (max-width: 767.98px) {
+  .recurso-didactico {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  .escudo-utn {
+    max-width: 90px;
+  }
+  
+  .separador-grande {
+    letter-spacing: 3px;
+    font-size: 1rem;
+  }
+  
+  .separador-fino {
+    letter-spacing: 2px;
+  }
+  
+  .imagen-placeholder {
+    min-height: 150px;
+  }
+  
+  .nota-docente {
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem !important;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .botones-accion {
+    gap: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .imagen-placeholder {
+    min-height: 180px;
+  }
+}
+
+/* ============================================
+   IMPRESIÓN - Estilos para versión impresa
+   ============================================ */
+
+@media print {
+  .btn,
+  .ratio,
+  .qr-placeholder,
+  iframe,
+  .seccion-multimedia {
+    display: none !important;
+  }
+  
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    font-style: italic;
+  }
+  
+  a[href^="#"]::after {
+    content: "";
+  }
+  
+  body {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+  
+  .seccion-multimedia,
+  .nota-docente {
+    background-color: #fff !important;
+    border: 1px solid #ccc !important;
+  }
+  
+  .tabla-resumen {
+    border-color: #000 !important;
+  }
+  
+  .tabla-header {
+    background-color: #e0e0e0 !important;
+    color: #000 !important;
+  }
+  
+  .imagen-placeholder {
+    border: 1px solid #000 !important;
+    background-color: #fff !important;
+  }
+  
+  .recurso-didactico {
+    max-width: 100%;
+    padding: 0;
+  }
+  
+  h2, h3 {
+    page-break-after: avoid;
+  }
+  
+  .imagen-placeholder,
+  .tabla-resumen,
+  .nota-docente {
+    page-break-inside: avoid;
+  }
+  
+  .fas, .fab, .far {
+    display: none !important;
+  }
+  
+  .escudo-utn {
+    max-width: 80px;
+    filter: grayscale(100%);
+  }
+  
+  .titulo-principal,
+  .titulo-seccion {
+    color: #000 !important;
+  }
+}
+
+/* ============================================
+   GLOBALES
+   ============================================ */
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+a {
+  text-decoration: none;
+}
